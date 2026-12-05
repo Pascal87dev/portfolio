@@ -23,7 +23,6 @@ export default function Reviews() {
             </div>
             <figcaption className="mt-6 border-t border-line pt-4">
               <p className="font-semibold">{r.name}</p>
-              <p className="text-sm text-muted">{r.role}</p>
             </figcaption>
           </figure>
         ))}
